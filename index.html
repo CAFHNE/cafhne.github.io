@@ -160,7 +160,7 @@ function typeClass(t){
 function render(list,kw){
   const box=$("list"),empty=$("empty");
   box.innerHTML="";
-  $("count").textContent="共 "+list.length+" 个角色"+(kw?"（关键词："+kw+"）":"");
+  $("count").textContent="共 "+list.length+" 项更新"+(kw?"（关键词："+kw+"）":"");
   if(!list.length){empty.style.display="block";return;}
   empty.style.display="none";
   list.forEach(ch=>{
